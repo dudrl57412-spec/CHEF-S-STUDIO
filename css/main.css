@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #333;
+}
+/* 공통영역 */
+.inner {
+  width: 1200px;
+  margin: 0 auto;
+  background-color: antiquewhite;
+}
+/* 전체영역 */
+/* 상단 */
+.header {
+  background-color: antiquewhite;
+}
+.header .inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* 로고 */
+.logo {
+  font-size: 30px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  padding: 20px;
+  /* background-color: blueviolet; */
+}
+/* 메뉴 */
+.nav {
+  /* background-color: brown; */
+}
+.nav ul {
+  display: flex;
+  gap: 25px;
+}
+.nav ul :hover {
+  color: white;
+  background-color: rgb(224, 166, 89);
+}
+/* 타이틀영역 */
+.title-section {
+  background-color: #eee;
+  padding: 60px 0;
+}
+.title-section .inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #eee;
+}
+.title-text h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+.title-text p {
+  color: #555;
+  font-size: 14px;
+}
+/* 필터영역 */
+.filter-btn {
+  background-color: #333;
+  color: #eee;
+  border: none;
+  padding: 10px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+/* 클래스영역 */
+/*  */
+.class-wrap{
+    background-color: #ffffff;
+}
+.class-wrap .inner {
+  padding: 60px 50px;
+  background-color: #ffffff;
+}
+.class-list {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+.card {
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: calc(100% / 4);
+  background-color: rgb(255, 255, 255);
+  overflow: hidden;
+}
+.card > img {
+  width: 100%;
+}
+/* 클래스설명 */
+.info{
+    padding: 15px;
+}
+.country{
+    align-items: center;
+    display: flex;
+    gap: 5px;
+    font-size: 12px;
+    color: #888;
+}
+.country img{
+    width: 18px;
+}
+.info h3{
+    font-size: 16px;
+    margin: 8px 0;
+}
+.price{
+    font-size: 14px;
+    font-weight: bold;
+}
